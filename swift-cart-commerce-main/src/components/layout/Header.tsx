@@ -1,9 +1,9 @@
 import { Button } from '@/components/ui/button';
 import {
-    DropdownMenu,
-    DropdownMenuContent,
-    DropdownMenuItem,
-    DropdownMenuTrigger,
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { useCart } from '@/contexts/CartContext';
@@ -20,7 +20,7 @@ export function Header() {
   const location = useLocation();
   const [isSearchOpen, setIsSearchOpen] = useState(false);
 
-  const storeName = storeSettings?.store_name || 'Black Beauty';
+  const storeName = 'Black Beauty';
   const storeLogo = storeSettings?.store_logo || '';
 
   const navigation = [
